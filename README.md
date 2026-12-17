@@ -9,7 +9,7 @@ Deepening my knowledge on **React** framework for frontend development and **Jav
 ## About Me
 
 - Currently working on personal and academic projects.
-- Interested in web development, software engineering, and automation.
+- Interested in web development, software engineering, game development, and automation.
 - Looking to collaborate on web applications and system development.
 - Open to learning opportunities, feedback, and collaboration.
 - Continuously improving my skills in full-stack development.
@@ -36,6 +36,7 @@ Deepening my knowledge on **React** framework for frontend development and **Jav
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-FF0000?style=for-the-badge)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
 ### Databases and Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -44,6 +45,7 @@ Deepening my knowledge on **React** framework for frontend development and **Jav
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+
 ---
 
 ## Featured Projects
@@ -54,6 +56,10 @@ Deepening my knowledge on **React** framework for frontend development and **Jav
 |---|---|---|---|
 | **[ID-Oto](https://github.com/dave192003/ID-Oto)** | A full-stack ID photo automation system that removes image backgrounds, enhances photo quality using a Mamdani Fuzzy Inference System, crops photos to standard ID dimensions, and arranges multiple copies into print-ready layouts. | Python, Flask, HTML, CSS, JavaScript, Docker | 🚧 Currently migrating into SPA |
 | **[GDL — Guhit Dave Lebico](https://github.com/dave192003/GDL)** | A personal website showcasing my creativity, web development skills, and personal projects. | HTML, CSS, JavaScript | 🚧 In Development |
+
+### 🎮 Game Development
+
+- **Godot 4** — Exploring 2D game development, shaders, animations, and gameplay mechanics.
 
 ### 🔍 Project Highlights
 
